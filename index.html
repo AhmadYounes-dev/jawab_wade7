@@ -161,8 +161,8 @@
         <p>Every player plays on their own phone, connected over Wi-Fi or mobile data. Phones don't need to be on the same network or in the same place. There is no offline or single-phone mode.</p>
       </div>
       <div class="mode">
-        <p class="name">Teams or solo · فرق أو فردي</p>
-        <p>Teams: two teams play at the same time, each on its own question, and each team votes on its answers together. Solo: one player gets the question and everyone else guesses on their own.</p>
+        <p class="name">Everyone for themselves · كلٌّ لنفسه</p>
+        <p>There are no teams. One player gets the question, and everyone else plays on their own phone and scores their own points.</p>
       </div>
     </div>
 
@@ -177,12 +177,12 @@
     <h3>Room settings</h3>
     <div class="modes">
       <div class="mode">
-        <p class="name">Mode</p>
-        <p>Teams (at least 2 players in each team) or solo.</p>
+        <p class="name">Game</p>
+        <p>جواب واضح (at least 2 players) or Best answer (at least 3 players).</p>
       </div>
       <div class="mode">
         <p class="name">Answers picked and tries</p>
-        <p>The question's owner picks 3, 4 or 5 answers; the guessers get 3, 4 or 5 tries.</p>
+        <p>The question's owner picks 3, 4 or 5 answers; the guessers get 3, 4 or 5 tries, never fewer than the answers picked.</p>
       </div>
       <div class="mode">
         <p class="name">Round time</p>
@@ -197,9 +197,9 @@
     <h2 id="how">How to play</h2>
     <ol class="steps">
       <li><strong>Pick.</strong> The question's owner secretly picks the answers they think the others will choose (1 minute; after that they are picked at random). Nobody else sees them.</li>
-      <li><strong>Guess.</strong> The guessers tap the answers they think were picked. In a team, everyone votes and the answer with the most votes is tried; a tied vote waits until you agree.</li>
-      <li><strong>Points.</strong> The first right answer scores as many points as there are picks, the next one a point less, and so on. A wrong answer scores nothing but uses a try. In solo, the question's owner scores the average of the guessers.</li>
-      <li><strong>Results.</strong> When everyone is done (or the time is up) you see every question with its owner's picks and everything that was tried. The controller goes on to the next round or ends the game.</li>
+      <li><strong>Guess.</strong> Each guesser taps the answers they think were picked, on their own phone, until they run out of tries or time.</li>
+      <li><strong>Points.</strong> The first right answer scores as many points as there are picks, the next one a point less, and so on. A wrong answer scores nothing but uses a try. The question's owner scores the average of the guessers.</li>
+      <li><strong>Results.</strong> When everyone is done (or the time is up) you see the question with its owner's picks and everything that was tried. The controller goes on to the next round or ends the game.</li>
     </ol>
     <h3>Best answer · أفضل جواب</h3>
     <p>One player owns the question and everyone else writes an answer to it. The owner reads the answers without names and chooses the best one. Whoever wrote it scores 1 point, and then you see who wrote each answer.</p>
@@ -221,7 +221,7 @@
     <h2 id="faq">Common questions</h2>
 
     <h3>How many players do we need?</h3>
-    <p>At least 2 and up to 10, each on their own phone. Teams need at least 2 players in each team, and Best answer needs at least 3 players.</p>
+    <p>At least 2 and up to 10, each on their own phone. Best answer needs at least 3 players.</p>
 
     <h3>How do I get the bonus questions?</h3>
     <p>In the game setup, the controller taps <strong>Watch &amp; unlock (شاهد واحصل عليها)</strong> under the bonus questions and watches a short ad to the end. That adds 20 questions to your next game of that kind. Each game has its own 20 and its own ad. If a Premium player is in the room, they are open without an ad.</p>
@@ -238,7 +238,7 @@
     </ul>
 
     <h3>Someone lost their connection or left during a game.</h3>
-    <p>They tap <strong>Join Game (انضم للعبة)</strong> and enter the room code with the <strong>same name</strong> to carry on. If the round can't go on without them (for example a team has nobody left to guess), it pauses until they're back, and the controller can end the round or the game. Otherwise the controller chooses to wait or carry on without them. If the controller leaves, control passes to another player.</p>
+    <p>They tap <strong>Join Game (انضم للعبة)</strong> and enter the room code with the <strong>same name</strong> to carry on. The game pauses when someone leaves. The controller can wait, carry on without them when the round allows it, or end the round or the game. If the controller leaves, control passes to another player.</p>
 
     <h3>I can't receive questions from a friend.</h3>
     <p>You can keep at most 300 questions for each game. If what your friend sends would take you over 300, it is refused and nothing is added. Delete some of your questions, then try again.</p>
@@ -275,7 +275,7 @@
     <h2>Player Names and Game Data</h2>
     <p>To play, you type a name of up to 12 characters. It is used only to show other players who is who in the room:</p>
     <ul>
-      <li>When you create or join a room, the App sends the following to our game server so the game can run: the name you enter, the room code, your in-game actions (such as the answers you pick, the answers you vote for, and the answers you write in Best answer), whether your phone owns Premium (yes or no), and how many questions the App has in each pack.</li>
+      <li>When you create or join a room, the App sends the following to our game server so the game can run: the name you enter, the room code, your in-game actions (such as the answers you pick, the answers you try, and the answers you write in Best answer), whether your phone owns Premium (yes or no), and how many questions the App has in each pack.</li>
       <li>When you create a room, the App also sends the progress of the save file you chose (which questions were already played), so questions don't repeat. The progress comes back to your phone and is written into that save file.</li>
       <li>If you own Premium, the App sends your own questions and their answers to the room, so they can be played in it.</li>
       <li>The server gives your seat a random player ID and a random key, so that you can get back into the same seat if your connection drops. They are not linked to your identity.</li>

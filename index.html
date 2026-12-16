@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support &amp; Privacy — جواب واضح</title>
+<meta name="description" content="Support, how to play and privacy policy for جواب واضح, an online party game for 2 to 10 players, each on their own phone: guess the answers the question's owner picked, or write the best answer yourself.">
+<style>
+  :root {
+    --ink: #1e0b3d;
+    --dim: #5b4a78;
+    --bg: #f6f1ff;
+    --panel: #ffffff;
+    --line: #e2d6f5;
+    --accent: #6526c4;
+    --soft: #efe6ff;
+    --gold: #8b56d9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 16px 80px;
+  }
+  header { margin-bottom: 22px; }
+  header h1 { font-size: 28px; margin: 0 0 6px; }
+  header p.sub { color: var(--dim); margin: 0; font-size: 14px; }
+
+  nav { margin: 0 0 28px; display: flex; gap: 10px; flex-wrap: wrap; }
+  nav a {
+    display: inline-block;
+    padding: 7px 15px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 28px 24px;
+    box-shadow: 0 6px 22px rgba(42, 18, 21, 0.06);
+    margin-bottom: 26px;
+  }
+  .card > h2.section {
+    font-size: 22px;
+    margin: 0 0 4px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  h2 { font-size: 18px; margin: 32px 0 10px; color: var(--ink); }
+  h3 { font-size: 15px; margin: 22px 0 4px; color: var(--ink); }
+  p, li { color: var(--dim); font-size: 15px; }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  strong { color: var(--ink); }
+
+  .steps { counter-reset: step; list-style: none; padding: 0; margin: 12px 0 0; }
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: 12px;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0 0; }
+  .mode {
+    background: var(--soft);
+    border-radius: 12px;
+    padding: 14px 18px;
+  }
+  .mode p { margin: 4px 0 0; }
+  .mode .name { margin: 0; font-weight: 700; color: var(--ink); font-size: 15px; }
+  .tag {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    vertical-align: 2px;
+    white-space: nowrap;
+  }
+
+  .contact {
+    background: var(--soft);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-top: 24px;
+  }
+  .contact p { margin: 6px 0; }
+  .contact .big { font-size: 17px; color: var(--ink); font-weight: 600; }
+
+  .ar { direction: rtl; text-align: right; }
+  .updated { margin-top: 28px; font-size: 13px; color: var(--dim); }
+  footer { text-align: center; margin-top: 32px; font-size: 13px; color: var(--dim); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>جواب واضح</h1>
+    <p class="sub">An online party game for 2 to 10 players · Support &amp; Privacy Policy</p>
+  </header>
+
+  <nav>
+    <a href="#support">Support</a>
+    <a href="#start">Starting a game</a>
+    <a href="#how">How to play</a>
+    <a href="#premium">Premium &amp; my questions</a>
+    <a href="#faq">Common questions</a>
+    <a href="#contact">Contact</a>
+    <a href="#privacy">Privacy Policy</a>
+  </nav>
+
+  <!-- ===================== SUPPORT ===================== -->
+  <div class="card" id="support">
+    <h2 class="section">Support</h2>
+
+    <h2>About the game</h2>
+    <p><strong>جواب واضح</strong> is a party game for <strong>2 to 10 players</strong>, each on their own phone. Each round one player gets a question with 8 answers (for example "Name something people take to the beach") and secretly picks the 3, 4 or 5 answers they think the others will choose. The others try to find those picks with a few tries. The sooner you find them, the more points you score.</p>
+    <p class="ar">لعبة جماعية من ٢ إلى ١٠ لاعبين، كلٌّ على هاتفه عبر الإنترنت. في كل جولة يأخذ لاعب سؤالاً له ٨ إجابات، ويختار سراً ٣ أو ٤ أو ٥ منها يظن أن الآخرين سيختارونها، والباقون يحاولون إيجادها بعدد محدود من المحاولات. كلما وجدتموها أسرع، زادت نقاطكم.</p>
+
+    <p>It has a second game, <strong>Best answer (أفضل جواب)</strong>, for <strong>3 to 10 players</strong>: the questions come with no answers. Everyone writes their own, and the question's owner chooses the best one without knowing who wrote it.</p>
+    <p class="ar">وفيها لعبة ثانية، <strong>أفضل جواب</strong>، من ٣ إلى ١٠ لاعبين: أسئلة فقط بلا إجابات. يكتب كل لاعب جوابه، ويختار صاحب السؤال أفضل جواب دون أن يعرف من كتبه.</p>
+
+    <h2>Online play only</h2>
+    <div class="modes">
+      <div class="mode">
+        <p class="name">Over the internet · عبر الإنترنت</p>
+        <p>Every player plays on their own phone, connected over Wi-Fi or mobile data. Phones don't need to be on the same network or in the same place. There is no offline or single-phone mode.</p>
+      </div>
+      <div class="mode">
+        <p class="name">Teams or solo · فرق أو فردي</p>
+        <p>Teams: two teams play at the same time, each on its own question, and each team votes on its answers together. Solo: one player gets the question and everyone else guesses on their own.</p>
+      </div>
+    </div>
+
+    <h2 id="start">Starting a game</h2>
+    <ol class="steps">
+      <li>Every player installs the game and makes sure their phone is <strong>connected to the internet</strong>.</li>
+      <li>One player taps <strong>Create Game (إنشاء لعبة)</strong>, types a name and picks or creates a <strong>save file</strong>. The game shows an <strong>8-digit room code</strong>.</li>
+      <li>The other players tap <strong>Join Game (انضم للعبة)</strong>, type their names and enter the room code.</li>
+      <li>The player who created the room (the controller) chooses the game (جواب واضح or Best answer) and the settings below and taps <strong>Start</strong>.</li>
+    </ol>
+
+    <h3>Room settings</h3>
+    <div class="modes">
+      <div class="mode">
+        <p class="name">Mode</p>
+        <p>Teams (at least 2 players in each team) or solo.</p>
+      </div>
+      <div class="mode">
+        <p class="name">Answers picked and tries</p>
+        <p>The question's owner picks 3, 4 or 5 answers; the guessers get 3, 4 or 5 tries.</p>
+      </div>
+      <div class="mode">
+        <p class="name">Round time</p>
+        <p>2, 3 or 5 minutes. In Best answer: 60, 90 or 120 seconds to write an answer.</p>
+      </div>
+      <div class="mode">
+        <p class="name">Questions <span class="tag">Premium</span></p>
+        <p>For each game: 100 free questions, 500 more with Premium, 20 bonus questions for the next game by watching a short ad, and the players' own questions.</p>
+      </div>
+    </div>
+
+    <h2 id="how">How to play</h2>
+    <ol class="steps">
+      <li><strong>Pick.</strong> The question's owner secretly picks the answers they think the others will choose (1 minute; after that they are picked at random). Nobody else sees them.</li>
+      <li><strong>Guess.</strong> The guessers tap the answers they think were picked. In a team, everyone votes and the answer with the most votes is tried; a tied vote waits until you agree.</li>
+      <li><strong>Points.</strong> The first right answer scores as many points as there are picks, the next one a point less, and so on. A wrong answer scores nothing but uses a try. In solo, the question's owner scores the average of the guessers.</li>
+      <li><strong>Results.</strong> When everyone is done (or the time is up) you see every question with its owner's picks and everything that was tried. The controller goes on to the next round or ends the game.</li>
+    </ol>
+    <h3>Best answer · أفضل جواب</h3>
+    <p>One player owns the question and everyone else writes an answer to it. The owner reads the answers without names and chooses the best one. Whoever wrote it scores 1 point, and then you see who wrote each answer.</p>
+    <h3>No repeats</h3>
+    <p>The save file remembers which questions you've played, so none comes back until the whole pack has been played. You can reset a pack from the setup.</p>
+
+    <h2 id="premium">Premium &amp; my questions</h2>
+    <div class="modes">
+      <div class="mode">
+        <p class="name">Premium <span class="tag">One-time purchase</span></p>
+        <p>500 more questions for each game, your own questions, and no ads, for you and everyone playing in your room.</p>
+      </div>
+      <div class="mode">
+        <p class="name">My questions · أسئلتي</p>
+        <p>Write up to 300 questions with 8 answers each, and up to 300 questions only for Best answer, and play them with friends. You can send up to 50 at a time to a friend, or receive theirs, with a short code.</p>
+      </div>
+    </div>
+
+    <h2 id="faq">Common questions</h2>
+
+    <h3>How many players do we need?</h3>
+    <p>At least 2 and up to 10, each on their own phone. Teams need at least 2 players in each team, and Best answer needs at least 3 players.</p>
+
+    <h3>How do I get the bonus questions?</h3>
+    <p>In the game setup, the controller taps <strong>Watch &amp; unlock (شاهد واحصل عليها)</strong> under the bonus questions and watches a short ad to the end. That adds 20 questions to your next game of that kind. Each game has its own 20 and its own ad. If a Premium player is in the room, they are open without an ad.</p>
+
+    <h3>Does the game need an internet connection?</h3>
+    <p>Yes. Every player needs their own phone connected to the internet. Wi-Fi and mobile data both work, and you don't need to be on the same network or in the same place.</p>
+
+    <h3>My friends can't join my room ("Room not found").</h3>
+    <ul>
+      <li>Check that they entered all <strong>8 digits</strong> of the room code.</li>
+      <li>Make sure every phone is <strong>connected to the internet</strong>.</li>
+      <li>Make sure the room is still open. A room closes automatically about 20 minutes after everyone has left it. If it closed, create a new one.</li>
+      <li>Make sure everyone has the <strong>latest version</strong> of the game. The game asks you to update when a newer version is needed.</li>
+    </ul>
+
+    <h3>Someone lost their connection or left during a game.</h3>
+    <p>They tap <strong>Join Game (انضم للعبة)</strong> and enter the room code with the <strong>same name</strong> to carry on. If the round can't go on without them (for example a team has nobody left to guess), it pauses until they're back, and the controller can end the round or the game. Otherwise the controller chooses to wait or carry on without them. If the controller leaves, control passes to another player.</p>
+
+    <h3>I can't receive questions from a friend.</h3>
+    <p>You can keep at most 300 questions for each game. If what your friend sends would take you over 300, it is refused and nothing is added. Delete some of your questions, then try again.</p>
+
+    <h3>Does everyone in the room need Premium?</h3>
+    <p>No. If one player in the room owns Premium, everyone in that room can play the premium questions, and nobody in the room sees ads. If the Premium owner leaves, the premium questions lock again.</p>
+
+    <h3>I bought Premium but it isn't on.</h3>
+    <p>Connect to the internet, open the <strong>Premium (مميز)</strong> screen or <strong>Settings (الإعدادات)</strong> and tap <strong>Restore purchases (استعادة المشتريات)</strong>. This checks your purchase with Google Play or the App Store again. Do the same after reinstalling the game or moving to a new phone, signed in with the same Google account or Apple ID you bought with.</p>
+
+    <h3>Can I play in English?</h3>
+    <p>Yes. The game and all its questions are in Arabic and English. Change the language from <strong>Settings (الإعدادات) → Language (اللغة)</strong>.</p>
+
+    <h3>I found a bug.</h3>
+    <p>Email us with what happened, how many players were in the room, and your phone model. A screenshot helps a lot.</p>
+
+    <div class="contact" id="contact">
+      <p class="big">Contact us</p>
+      <p>Email: <a href="mailto:younesdevelopment@gmail.com">younesdevelopment@gmail.com</a></p>
+      <p>Instagram: <a href="https://www.instagram.com/younes_development" target="_blank" rel="noopener">@younes_development</a></p>
+      <p>We reply to every message, usually within 48 hours. Support is available in <strong>Arabic and English</strong>.</p>
+    </div>
+  </div>
+
+  <!-- ===================== PRIVACY ===================== -->
+  <div class="card" id="privacy">
+    <h2 class="section">Privacy Policy</h2>
+
+    <p>This Privacy Policy explains what information جواب واضح ("the App", "we", "us") collects, how it is used, and the choices you have. By using the App, you agree to this policy.</p>
+
+    <h2>Information We Do Not Collect</h2>
+    <p>The App does not require an account, login or sign-up of any kind. We do not ask for your email address, phone number, contacts, photos or precise location, and the App does not access them.</p>
+
+    <h2>Player Names and Game Data</h2>
+    <p>To play, you type a name of up to 12 characters. It is used only to show other players who is who in the room:</p>
+    <ul>
+      <li>When you create or join a room, the App sends the following to our game server so the game can run: the name you enter, the room code, your in-game actions (such as the answers you pick, the answers you vote for, and the answers you write in Best answer), whether your phone owns Premium (yes or no), and how many questions the App has in each pack.</li>
+      <li>When you create a room, the App also sends the progress of the save file you chose (which questions were already played), so questions don't repeat. The progress comes back to your phone and is written into that save file.</li>
+      <li>If you own Premium, the App sends your own questions and their answers to the room, so they can be played in it.</li>
+      <li>The server gives your seat a random player ID and a random key, so that you can get back into the same seat if your connection drops. They are not linked to your identity.</li>
+      <li>The server shares your name and the state of the game (such as the questions, the answers tried and the points) with the other players in the same room, as the game requires. A question owner's picks are never sent to another player's phone before the round's results.</li>
+      <li>In Best answer, the answers you write are shown to everyone in the room: without your name while the best one is being chosen, and with your name in the results. Please don't write personal information in them.</li>
+      <li>Room data, including own questions and written answers, is kept on the server only while the room is in use, and is deleted automatically about 20 minutes after everyone has left the room.</li>
+      <li>Other players in your room can see the name you enter. You are free to use a nickname.</li>
+    </ul>
+
+    <h2>Sending Save Files and Questions to a Friend</h2>
+    <p>When you send a save file or some of your questions to a friend, the App sends them, with your name, through our server to the phone showing the 6-digit code you typed. The server keeps them only until they are delivered, and at most 10 minutes. Nothing is sent unless you start it.</p>
+
+    <h2>Our Game Server</h2>
+    <p>Online rooms run on our own server, hosted by <strong>Cloudflare</strong>. All connections to it are encrypted. Like any internet service, Cloudflare processes your device's IP address to deliver the connection, and keeps short technical logs (such as the time of a request and basic connection details) for a few days, which we use only to keep the service working and fix problems. We do not use this information to identify you, and we do not sell or share it.</p>
+
+    <h2>Google Firebase</h2>
+    <p>The App uses <strong>Google Firebase</strong> for two things:</p>
+    <ul>
+      <li><strong>Update check:</strong> when the App starts, it asks Firebase Remote Config whether a newer version of the App is required. Firebase uses a random installation identifier and basic information (such as the App version and platform) for this.</li>
+      <li><strong>Purchase check:</strong> when you buy or restore Premium, the purchase receipt issued by the store is checked by our service on Firebase, as described under In-App Purchases below.</li>
+    </ul>
+    <p>Firebase is operated by Google under its own privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+
+    <h2>Information Stored On Your Device</h2>
+    <p>The App saves a small amount of information locally on your own device:</p>
+    <ul>
+      <li>The name you last played with, so you don't have to type it again.</li>
+      <li>Your language choice (Arabic or English).</li>
+      <li>Your save files (their names and which questions were played).</li>
+      <li>Your own questions and their answers, if you own Premium.</li>
+      <li>The code of the last room you were in, with its player ID and key, so entering that room's code again gives you back your seat.</li>
+      <li>Whether you own Premium, so it stays on.</li>
+      <li>Your ad consent choices, where they apply.</li>
+    </ul>
+    <p>This information is sent only as described above (when you play in a room, or send something to a friend). All of it is removed if you uninstall the App.</p>
+
+    <h2>Advertising</h2>
+    <p>The App shows ads served through <strong>Google AdMob</strong>: banner ads at the bottom of the menu screens, full-screen ads between rounds (after every few rounds), and optional rewarded ads that a player can choose to watch to unlock 20 bonus questions for the next game. No banner ads are shown during a game. Buying Premium removes all ads.</p>
+    <p>AdMob may also show ads from its partner ad networks, such as <strong>Unity Ads</strong>. To serve and measure ads, Google's AdMob SDK and its partners may collect information such as your device's advertising identifier, general (non-precise) location derived from your IP address, basic device information, and how you interact with ads. We do not control this data collection directly. It is handled by those companies under their own privacy policies, which we encourage you to review: Google at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a> (and how Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>), and Unity at <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a>.</p>
+    <p>Where required by law (for example in the European Economic Area, the United Kingdom and Switzerland), you will be asked for your consent before personalized ads are shown, and you can change your choice later from <strong>Settings → Privacy settings</strong> in the App. Players in US states with privacy laws can opt out of the sale or sharing of their information from the same place. On iPhone, if the App asks for permission to track your activity, you can decline. You will still see ads, but they will be less personalized.</p>
+    <p>You can also limit ad personalization at any time from your device's settings (for example Settings → Google → Ads on Android, or Settings → Privacy &amp; Security → Apple Advertising on iOS).</p>
+
+    <h2>In-App Purchases</h2>
+    <p>The App offers an optional one-time purchase, <strong>Premium</strong>, which removes all ads and unlocks 500 more questions for each game and your own questions, for you and everyone in the rooms you play in. The free version of the game is fully playable without buying anything.</p>
+    <p>Purchases are processed entirely by Google Play or the Apple App Store. We never see or store your payment details (card numbers, billing address, etc.). To make sure a purchase is genuine, the App sends the purchase receipt issued by the store to our purchase-check service (Google Cloud Functions, through Firebase), which asks Google Play or Apple to confirm it. The receipt contains no payment details. We only keep a short log of which product was checked and whether it was confirmed. Restoring a purchase works the same way.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>The App is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided us information (for example, through the contact email below), please contact us and we will remove it.</p>
+
+    <h2>Links to Other Apps and Sites</h2>
+    <p>The App's Settings screen can open our Instagram account, your email app (to contact us), and the App's page on Google Play or the App Store. Those services are run by Meta, Google and Apple under their own privacy policies.</p>
+
+    <h2>If You Contact Us</h2>
+    <p>If you email us for support or to report a bug, we will receive whatever information you choose to include in that email (such as your email address and message), and we use it only to respond to you.</p>
+
+    <h2>Data Security</h2>
+    <p>The App has no accounts and we keep no database of users. Game data travels over encrypted connections, and online rooms and transfers are deleted automatically after the short times described above. Data handled by Google (AdMob and Firebase), Unity, Cloudflare and the app stores is protected under their own security practices.</p>
+
+    <h2>Your Choices</h2>
+    <ul>
+      <li>You can use a nickname instead of your real name.</li>
+      <li>You can limit ad personalization or withdraw ad consent from the App's privacy settings or your device's settings, as described above.</li>
+      <li>You can delete your save files and your own questions in the App at any time.</li>
+      <li>Uninstalling the App removes all locally stored data described above.</li>
+      <li>You can contact us at any time with questions or requests about your data.</li>
+    </ul>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time, for example as the App gains new features. Changes will be posted on this page with an updated date below.</p>
+
+    <h2>Contact Us</h2>
+    <p>Questions about this policy? Reach us at <a href="mailto:younesdevelopment@gmail.com">younesdevelopment@gmail.com</a> or on Instagram <a href="https://www.instagram.com/younes_development" target="_blank" rel="noopener">@younes_development</a>.</p>
+
+    <p class="updated">Effective date: December 5, 2026 · Last updated: December 16, 2026</p>
+  </div>
+
+  <footer>جواب واضح</footer>
+</div>
+</body>
+</html>
